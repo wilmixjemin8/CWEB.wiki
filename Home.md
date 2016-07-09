@@ -16,8 +16,12 @@ a) WEB1.0,WEB2.0, WEB3.0
 
 b) WEB4.0 
 
-c) WEB5.0 
+c) WEB5.0 (most Powerful Advanced Business).
+it is ranked as Rank Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+(infinitive  pow  infinitive pow infinitive  and  so on....)
+
+(Can't be determined)
 ......
 
 
