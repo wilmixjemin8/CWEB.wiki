@@ -19,6 +19,8 @@ b) WEB4.0
 c) WEB5.0 (most Powerful Advanced Business).
 it is ranked as Rank Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+d) WEB6.0=>AJAVA(ADVANCEDJAVA with JAS)
+
 (infinitive  pow  infinitive pow infinitive  and  so on....)
 
 (Can't be determined)
@@ -29,7 +31,7 @@ it is ranked as Rank Z''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 These  are Advanced  cloud  Technologies with  wallet.....
 
-Note: This  Web 6.0 and  Web 7.0 Technologies  will  be  invented later  in  year  2017. 
+Note: This  Web 7.0 and  Web 8.0 Technologies  will  be  invented later  in  year  2017. 
 Note: Web3.0  technolgy  url is  : http://wilmix7.github.io/WEB3.0.
 Note: after  100  technolgies came to  an end  and  after  that ..........
 Wilmix  real  Most  powerful   technology will come  after   2020  which  is  ????.
