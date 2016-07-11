@@ -10,7 +10,7 @@ CWEB Technologies consists  of 100 technologies and   WEB1.0, WEB3.0,WEB 5.0  is
 CWEB Section contains   
 
 
-a) WEB1.0,WEB2.0, WEB3.0
+a) WEB1.0, WEB3.0
 
 
 
@@ -28,7 +28,7 @@ d) WEB6.0=>AJAVA(ADVANCEDJAVA with JAS)
 
 100) WEB100.0
 
-These  are Advanced  cloud  Technolgies with  wallet.....
+These  are Advanced  cloud  Technologies with  wallet.....
 
 Note: Remaining Technologies .... will  be  invented later  in  year  2017. 
 Note: Web3.0  technology  url is  : http://wilmix7.github.io/WEB3.0.
