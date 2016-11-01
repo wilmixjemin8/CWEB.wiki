@@ -31,7 +31,7 @@ d) WEB6.0=>AJAVA(ADVANCEDJAVA with JAS)
 
 These  are Advanced  remote  Webapplication or  terminal  webservice with  wallet.....
 
-Note: Remaining Technologies, programming langauages  .... will  be  invented later  in  year  2017. 
+Note: Remaining Technologies, programming languages  .... will  be  invented later  in  year  2017. 
 
 
 Wilmix  real  Most  powerful  Programming Language will come  after   2020  which  is  ????.
